@@ -1,0 +1,33 @@
+{
+  "id": "./label.html",
+  "name": "PROJECT ALIEN × ALIEN｜インディーズ・レーベル",
+  "short_name": "ALIEN×ALIEN",
+  "description": "未知と未知が、出会う場所。異なる個性・価値観・創造性を掛け合わせ、新しい物語や表現を生み出すインディーズ・レーベルです。",
+  "start_url": "./label.html",
+  "scope": "./label.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e9f8ff",
+  "theme_color": "#d9f1ff",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "label/label-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "label/label-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "label/label-icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

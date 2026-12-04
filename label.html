@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>document.documentElement.classList.add('js');</script>
+<title>PROJECT ALIEN × ALIEN｜インディーズ・レーベル</title>
+
+<meta name="description" content="未知と未知が、出会う場所。異なる個性・価値観・創造性を掛け合わせ、新しい物語や表現を生み出すインディーズ・レーベルです。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PROJECT ALIEN × ALIEN｜インディーズ・レーベル">
+<meta property="og:description" content="未知と未知が、出会う場所。異なる個性・価値観・創造性を掛け合わせ、新しい物語や表現を生み出すインディーズ・レーベルです。">
+<meta property="og:url" content="https://stationaryobserverno043.github.io/mission-home/label.html">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://stationaryobserverno043.github.io/mission-home/label/label_illust.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="宇宙船の窓の外に浮かぶALIEN×ALIENのロゴを見上げる、ヒマジンとジャコ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@teabreak_inv">
+<meta name="twitter:title" content="PROJECT ALIEN × ALIEN｜インディーズ・レーベル">
+<meta name="twitter:description" content="未知と未知が、出会う場所。異なる個性・価値観・創造性を掛け合わせ、新しい物語や表現を生み出すインディーズ・レーベルです。">
+<meta name="twitter:image" content="https://stationaryobserverno043.github.io/mission-home/label/label_illust.jpg">
+
+<link rel="manifest" href="manifest-label.json">
+<link rel="apple-touch-icon" sizes="180x180" href="label/label-icon-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="label/label-icon-192.png">
+<meta name="theme-color" content="#d9f1ff">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ALIEN×ALIEN">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --sky: #24bbfd;        /* ロゴの水色 */
+  --sky-deep: #0873b5;   /* 文字・ボタン用の濃い水色（白文字で読める濃さ） */
+  --line: #cfeafb;
+  --line2: #a9dcf7;
+  --text: #12304a;
+  --text2: #2f4c65;
+  --dim: #5a7a92;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: #ffffff;
+  background-image: linear-gradient(180deg, #cdeeff 0, #eaf8ff 440px, #ffffff 960px);
+  background-repeat: no-repeat;
+  color: var(--text);
+  font-family: 'Noto Sans JP', sans-serif;
+  line-height: 1.8;
+  overflow-x: hidden;
+  min-height: 100vh;
+  line-break: strict;
+  overflow-wrap: break-word;
+  word-break: auto-phrase;
+}
+@supports not (word-break: auto-phrase) { body { word-break: keep-all; } }
+
+/* ── きらめき（水色の小さな星） ── */
+.stars { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
+.star {
+  position: absolute; border-radius: 50%; background: var(--sky);
+  animation: twinkle var(--d, 4s) infinite var(--delay, 0s);
+}
+@keyframes twinkle {
+  0%, 100% { opacity: var(--min, 0.08); }
+  50% { opacity: var(--max, 0.5); }
+}
+
+/* ── LAYOUT ── */
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ── HEADER ── */
+.label-header { padding: 44px 0 36px; text-align: center; }
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Orbitron', monospace;
+  font-size: 9px;
+  color: var(--dim);
+  text-decoration: none;
+  letter-spacing: 2px;
+  margin-bottom: 28px;
+  padding: 7px 14px;
+  border: 1px solid var(--line2);
+  border-radius: 2px;
+  background: rgba(255,255,255,0.65);
+  transition: color .2s, border-color .2s;
+}
+.back-link:hover { color: var(--sky-deep); border-color: var(--sky); }
+.back-link:focus-visible, .book-btn:focus-visible, .book-cover:focus-visible {
+  outline: 2px solid var(--sky-deep);
+  outline-offset: 3px;
+}
+
+.label-eyebrow {
+  font-family: 'Orbitron', monospace;
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: var(--sky-deep);
+  opacity: 0.75;
+  margin-bottom: 18px;
+}
+.label-title { margin: 0 auto; font-size: inherit; font-weight: inherit; }
+.label-project {
+  display: block;
+  font-family: 'Orbitron', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 8px;
+  padding-left: 8px;
+  color: var(--sky-deep);
+  margin-bottom: 8px;
+}
+.label-logo {
+  display: block;
+  width: min(86%, 460px);
+  height: auto;
+  margin: 0 auto;
+  filter: drop-shadow(0 8px 20px rgba(36,187,253,0.30));
+}
+.label-kind { margin-top: 14px; font-size: 12px; letter-spacing: 3px; color: var(--dim); }
+.label-catch {
+  margin-top: 26px;
+  font-size: clamp(17px, 5vw, 21px);
+  font-weight: 700;
+  line-height: 1.7;
+  color: var(--text);
+}
+.label-count {
+  display: inline-block;
+  margin-top: 22px;
+  font-family: 'Orbitron', monospace;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--sky-deep);
+  padding: 5px 16px;
+  border: 1px solid var(--line2);
+  border-radius: 999px;
+  background: rgba(255,255,255,0.7);
+}
+
+/* ── MANIFESTO ── */
+.manifesto { padding: 12px 0 8px; text-align: center; }
+.mf-lead { font-size: clamp(16px, 4.6vw, 19px); font-weight: 700; line-height: 1.8; color: var(--text); }
+.mf-body { margin-top: 24px; font-size: 14px; line-height: 2; color: var(--text2); }
+.mf-motto {
+  margin-top: 38px;
+  font-family: 'Orbitron', monospace;
+  font-size: clamp(13px, 3.8vw, 16px);
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: var(--sky-deep);
+}
+.mf-motto-jp { margin-top: 6px; font-size: 14px; color: var(--text2); }
+.mf-close { margin-top: 38px; font-size: 14px; line-height: 2; color: var(--text); }
+
+/* ── RELEASES（書籍の一覧） ── */
+.releases { padding: 48px 0 8px; }
+.rel-head { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; }
+.rel-head::after { content: ''; flex: 1; height: 1px; background: var(--line2); }
+.rel-label { font-family: 'Orbitron', monospace; font-size: 10px; letter-spacing: 3px; color: var(--sky-deep); }
+
+.book-card {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 28px 22px 24px;
+  box-shadow: 0 10px 34px rgba(36,150,220,0.10);
+}
+.book-divider { height: 22px; }
+.book-no {
+  font-family: 'Orbitron', monospace;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--sky-deep);
+  margin-bottom: 20px;
+  text-align: center;
+}
+.book-cover { display: block; width: min(62%, 230px); margin: 0 auto 24px; }
+.book-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  box-shadow: 0 12px 30px rgba(18,48,74,0.32), 0 2px 6px rgba(18,48,74,0.2);
+}
+.book-title {
+  font-size: clamp(17px, 5vw, 21px);
+  font-weight: 700;
+  line-height: 1.6;
+  color: var(--text);
+  text-align: center;
+}
+.book-title span { display: block; }
+.book-subtitle { margin-top: 10px; font-size: 12.5px; letter-spacing: 0.5px; color: var(--sky-deep); text-align: center; }
+.book-desc { margin-top: 16px; font-size: 13px; line-height: 1.9; color: var(--text2); text-align: center; }
+.book-meta { margin: 20px auto 0; max-width: 320px; display: grid; gap: 6px; font-size: 12px; }
+.book-meta div { display: flex; gap: 12px; }
+.book-meta dt { flex: 0 0 3em; color: var(--dim); }
+.book-meta dd { color: var(--text2); }
+.book-btn {
+  display: block;
+  margin-top: 24px;
+  padding: 14px 18px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+  background: var(--sky-deep);
+  border-radius: 12px;
+  transition: background .2s;
+}
+.book-btn:hover { background: #065f95; }
+
+@media (min-width: 640px) {
+  .book-card { padding: 32px 32px 28px; }
+  .book-inner { display: grid; grid-template-columns: 210px 1fr; gap: 32px; align-items: start; }
+  .book-no { text-align: left; }
+  .book-cover { width: 100%; margin: 0; }
+  .book-title, .book-subtitle, .book-desc { text-align: left; }
+  .book-meta { margin-left: 0; }
+}
+
+/* ── END VISUAL ── */
+.label-visual { margin: 44px 0 56px; }
+.label-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  border: 1px solid var(--line2);
+  box-shadow: 0 12px 36px rgba(36,150,220,0.22);
+}
+
+/* ── FOOTER ── */
+.label-footer {
+  border-top: 1px solid var(--line);
+  padding: 28px 0 44px;
+  text-align: center;
+  background: rgba(255,255,255,0.65);
+  position: relative;
+  z-index: 1;
+}
+.label-footer .back-link { margin-bottom: 20px; }
+.label-footer p {
+  font-family: 'Orbitron', monospace;
+  font-size: 8px;
+  letter-spacing: 2px;
+  line-height: 2.2;
+  color: var(--dim);
+}
+
+/* ── ロゴ・イラスト・表紙の保存抑止（長押しメニュー・ドラッグ・選択を無効化） ── */
+.label-logo, .book-cover img, .label-visual img {
+  pointer-events: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+}
+
+/* ── 注意書き ── */
+.label-notice {
+  max-width: 420px;
+  margin: 0 auto 26px;
+  padding: 16px 18px;
+  border: 1px dashed var(--line2);
+  border-radius: 12px;
+  background: rgba(255,255,255,0.75);
+  font-size: 11.5px;
+  line-height: 1.95;
+  color: var(--text2);
+  text-align: center;
+}
+.label-notice-title {
+  font-family: 'Orbitron', monospace;
+  font-size: 8px;
+  letter-spacing: 2px;
+  color: var(--dim);
+  margin-bottom: 8px;
+}
+.label-notice a { color: var(--sky-deep); }
+
+/* ── FADE IN ── */
+.js .fade-in { opacity: 0; transform: translateY(16px); transition: opacity .5s, transform .5s; }
+.js .fade-in.in { opacity: 1; transform: translateY(0); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .star { animation: none; opacity: 0.2; }
+  .js .fade-in { opacity: 1; transform: none; transition: none; }
+}
+
+.mf-body, .mf-close, .book-desc, .book-title, .label-catch { text-wrap: balance; }
+</style>
+</head>
+<body>
+
+<div class="stars" id="stars" aria-hidden="true"></div>
+
+<!-- HEADER：冒頭にロゴ -->
+<header class="label-header">
+  <div class="container">
+    <a href="./index.html" class="back-link">← MISSION HOME へ<wbr>帰還</a>
+    <div class="label-eyebrow">// 出版企画</div>
+    <h1 class="label-title">
+      <span class="label-project">PROJECT</span>
+      <img class="label-logo" draggable="false" src="label/label_logo.png" width="900" height="213" alt="ALIEN × ALIEN">
+    </h1>
+    <div class="label-kind">インディーズ・<wbr>レーベル</div>
+    <p class="label-catch">未知と<wbr>未知が、<wbr>出会う<wbr>場所。</p>
+    <div class="label-count" id="release-count">刊行タイトル数：1</div>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+
+    <!-- レーベルについて -->
+    <section class="manifesto fade-in" aria-label="レーベルについて">
+      <p class="mf-lead">世界は、<wbr>視点の数だけ<wbr>異なる。</p>
+
+      <p class="mf-body">
+        PROJECT ALIEN × ALIENは、<br>
+        異なる<wbr>個性・<wbr>価値観・<wbr>創造性を<wbr>掛け合わせ、<br>
+        新しい<wbr>物語や<wbr>表現を<wbr>生み出す<br>
+        インディーズ・<wbr>レーベルです。<wbr>
+      </p>
+
+      <p class="mf-body">
+        小説、<wbr>エッセイ、<wbr>デジタルコンテンツ、<br>
+        WEBアプリなど。<wbr>
+      </p>
+
+      <p class="mf-body">
+        ジャンルや<wbr>形式にとらわれず、<br>
+        「自分らしさ」から<wbr>生まれる<wbr>創作を<wbr>応援します。<wbr>
+      </p>
+
+      <p class="mf-body">
+        ひとりでは<wbr>生まれなかった<wbr>発想も、<br>
+        異なる<wbr>誰かと<wbr>出会うことで、<br>
+        新しい<wbr>可能性に<wbr>変わる。<wbr>
+      </p>
+
+      <p class="mf-motto">PLAY · CREATE · ENCOUNTER</p>
+      <p class="mf-motto-jp">遊び、<wbr>創り、<wbr>未知と<wbr>出会う。</p>
+
+      <p class="mf-close">
+        ここから<wbr>始まるのは、<br>
+        まだ<wbr>誰も知らない<wbr>物語かもしれません。<wbr>
+      </p>
+    </section>
+
+    <!-- 書籍の一覧 -->
+    <section class="releases" aria-labelledby="rel-title">
+      <div class="rel-head"><span class="rel-label" id="rel-title">▷ RELEASES</span></div>
+
+      <!--
+        ▼ 次の書籍を追加するとき
+        下の <article class="book-card"> 〜 </article> を丸ごとコピーし、
+        その直後に <div class="book-divider"></div> を置いて貼り付け、
+        「書籍第○弾」「書名」「表紙画像」「リンク」を書き換えてください。
+        表紙画像は label/ フォルダに置いてください（例：label/cover_book02.jpg）。
+        一番上のバッジ「刊行タイトル数」は、カードの数から自動で数えます。
+      -->
+
+      <!-- 書籍第一弾 -->
+      <article class="book-card fade-in">
+        <div class="book-no">▷書籍第一弾</div>
+        <div class="book-inner">
+          <a class="book-cover" href="https://amzn.asia/d/08yAsIxn" target="_blank" rel="noopener" aria-label="Amazonで『Q.宇宙人ごっこ？ A.いいえ、秘密工作です。』を見る">
+            <img draggable="false" src="label/cover_book01.jpg" width="480" height="768" alt="『Q.宇宙人ごっこ？ A.いいえ、秘密工作です。』の表紙" loading="lazy">
+          </a>
+          <div class="book-body">
+            <h2 class="book-title">
+              <span>Q.宇宙人ごっこ？</span>
+              <span>A.いいえ、<wbr>秘密工作です。</span>
+            </h2>
+            <div class="book-subtitle">作業療法士が<wbr>考える、<wbr>SNS上の<wbr>秘密基地</div>
+            <p class="book-desc">
+              正解だらけの<wbr>地球、<br>
+              自分らしさを<wbr>観測する<wbr>ミッション
+            </p>
+            <dl class="book-meta">
+              <div><dt>著</dt><dd>グレイ=ニートゥ=ヒマジン</dd></div>
+              <div><dt>出版</dt><dd>PROJECT ALIEN × ALIEN</dd></div>
+              <div><dt>形式</dt><dd>Kindle</dd></div>
+            </dl>
+            <a class="book-btn" href="https://amzn.asia/d/08yAsIxn" target="_blank" rel="noopener">Amazonで<wbr>見る ▷</a>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- 末尾：ヒマジンとジャコのイラスト -->
+    <figure class="label-visual fade-in">
+      <img draggable="false" src="label/label_illust.jpg" width="1200" height="630" alt="宇宙船の窓の外に浮かぶALIEN×ALIENのロゴを見上げる、ヒマジンとジャコ" loading="lazy">
+    </figure>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="label-footer">
+  <div class="container">
+    <a href="./index.html" class="back-link">← MISSION HOME へ<wbr>帰還</a>
+    <div class="label-notice">
+      <div class="label-notice-title">// NOTICE</div>
+      当ページの<wbr>ロゴ・<wbr>イラスト、<wbr>および<br>
+      「PROJECT ALIEN × ALIEN」の<wbr>名称は、<br>
+      無断での<wbr>転載・<wbr>改変・<wbr>使用をご<wbr>遠慮ください。<br>
+      ご<wbr>利用をご<wbr>希望の場合は、<br>
+      <a href="https://x.com/teabreak_inv" target="_blank" rel="noopener">X<wbr>（@teabreak_inv）</a>までご<wbr>連絡ください。<wbr>
+    </div>
+    <p>PROJECT ALIEN × ALIEN — INDIE LABEL<br>
+    PLAY · CREATE · ENCOUNTER<br>
+    MISSION EARTH GUARD ／ 恒点観測員043号</p>
+  </div>
+</footer>
+
+<script>
+// ── きらめき生成 ──
+const starsEl = document.getElementById('stars');
+for (let i = 0; i < 46; i++) {
+  const s = document.createElement('div');
+  s.className = 'star';
+  const size = Math.random() * 2 + 1;
+  s.style.cssText = `
+    width:${size}px; height:${size}px;
+    top:${Math.random()*100}%; left:${Math.random()*100}%;
+    --d:${3+Math.random()*4}s; --delay:${Math.random()*4}s;
+    --min:${0.06+Math.random()*0.1}; --max:${0.3+Math.random()*0.35};
+  `;
+  starsEl.appendChild(s);
+}
+
+// ── フェードイン ──
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+}, { threshold: 0.15 });
+document.querySelectorAll('.fade-in').forEach(el => io.observe(el));
+
+// ── 刊行タイトル数：書籍カードの数を自動で数える ──
+(function () {
+  const n = document.querySelectorAll('.book-card').length;
+  const el = document.getElementById('release-count');
+  if (el && n) el.textContent = `刊行タイトル数：${n}`;
+})();
+</script>
+
+</body>
+</html>

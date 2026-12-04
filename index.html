@@ -1025,6 +1025,58 @@ nav {
 .pl-title { font-family: 'Orbitron', monospace; font-size: 13px; font-weight: 900; letter-spacing: 1.5px; }
 .pl-sub { font-size: 11px; line-height: 1.6; }
 
+/* ── LABEL（出版企画の予告カード） ── */
+.label-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  text-align: center;
+  padding: 28px 20px 24px;
+  border-radius: 16px;
+  border: 1px solid #bfe6fb;
+  background: linear-gradient(180deg, #e6f7ff 0%, #ffffff 78%);
+  transition: border-color .2s, box-shadow .2s;
+}
+.label-card:hover { border-color: #24bbfd; box-shadow: 0 8px 28px rgba(36,187,253,0.18); }
+.label-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.label-card-logo { display: block; width: 72%; max-width: 280px; height: auto; margin: 0 auto 16px; }
+.label-card-tag { font-size: 15px; font-weight: 700; line-height: 1.7; color: var(--text); }
+.label-card-desc { margin-top: 10px; font-size: 12.5px; line-height: 1.9; color: var(--text3); }
+.label-card-book {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 22px;
+  padding-top: 20px;
+  border-top: 1px dashed #bfe6fb;
+  text-align: left;
+}
+.label-card-cover { flex: 0 0 auto; width: 76px; height: auto; border-radius: 4px; box-shadow: 0 4px 14px rgba(18,48,74,0.28); }
+.label-card-booktext { min-width: 0; }
+.lb-kicker { display: block; font-family: 'Orbitron', monospace; font-size: 10px; letter-spacing: 1px; color: var(--accent); }
+.lb-title { display: block; margin-top: 4px; font-size: 13px; font-weight: 700; line-height: 1.7; color: var(--text); }
+.lb-author { display: block; margin-top: 4px; font-size: 11px; color: var(--dim); }
+.label-card-cta {
+  display: inline-block;
+  margin-top: 22px;
+  padding: 10px 24px;
+  border: 1px solid #0873b5;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #0873b5;
+  transition: background .2s, color .2s;
+}
+.label-card:hover .label-card-cta { background: #0873b5; color: #ffffff; }
+/* ロゴ・表紙は長押しメニュー・ドラッグ・選択の対象にしない（カード全体のリンクは有効のまま） */
+.label-card-logo, .label-card-cover {
+  pointer-events: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+}
+
 /* ── HERO：ベネフィット＋主CTA ── */
 
 /* ── HERO：新しい軸（AI×3つの力） ── */
@@ -1962,6 +2014,29 @@ body { line-break: strict; overflow-wrap: break-word; word-break: auto-phrase; }
 </div>
 
 <div class="grid-col grid-col-right">
+<section id="label">
+  <div class="container">
+    <div class="section-label">// 出版企画</div>
+    <div class="section-title">■ LABEL</div>
+    <div class="divider"><span class="divider-text">ALIEN × ALIEN</span></div>
+
+    <a class="label-card fade-in" href="./label.html">
+      <img class="label-card-logo" draggable="false" src="label/label_logo.png" width="900" height="213" alt="PROJECT ALIEN × ALIEN" loading="lazy">
+      <div class="label-card-tag">未知と<wbr>未知が、<wbr>出会う<wbr>場所。</div>
+      <div class="label-card-desc">異なる<wbr>個性・<wbr>価値観・<wbr>創造性を<wbr>掛け合わせ、<br>新しい<wbr>物語や<wbr>表現を<wbr>生み出す<br>インディーズ・<wbr>レーベル。</div>
+      <div class="label-card-book">
+        <img class="label-card-cover" draggable="false" src="label/cover_book01.jpg" width="480" height="768" alt="" loading="lazy">
+        <div class="label-card-booktext">
+          <span class="lb-kicker">▷書籍第一弾</span>
+          <span class="lb-title">Q.宇宙人ごっこ？<br>A.いいえ、<wbr>秘密工作です。</span>
+          <span class="lb-author">著：グレイ=ニートゥ=ヒマジン</span>
+        </div>
+      </div>
+      <div class="label-card-cta">レーベルを<wbr>見る ▷</div>
+    </a>
+  </div>
+</section>
+
 <section id="contact">
   <div class="container">
     <div class="section-label">// 通信チャンネル</div>
